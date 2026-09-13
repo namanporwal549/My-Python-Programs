@@ -1,0 +1,8 @@
+#Print 1's,10's and 100's digit from 3 digit number
+num = int(input("Enter a 3 digit number: "))
+ones_digit = num%10
+tens_digit = (num//10)%10
+hundreds_digit = num//100
+print("1's digit:", ones_digit)
+print("10's digit:", tens_digit)
+print("100's digit:", hundreds_digit)
